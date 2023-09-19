@@ -3,6 +3,9 @@ Welcome to the Luh47.github.io wiki!
 ## Sou o Luiz aspirante á programação, estou estudando e me desenvolvendo.
 ## Em breve terá grandes e lindos Projetos por aqui..
 
+## I'm Luiz, aspiring to programming, I'm studying and developing.
+## Soon there will be big and beautiful projects here..
+
 ## Luiz Eduardo 💻 
 
 - -  **Programador** **Javascript** **web** 📕 
@@ -31,3 +34,9 @@ Welcome to the Luh47.github.io wiki!
 </a>
 </div>
 
+## Luiz Eduardo 💻
+
+- - **Programmer** **Javascript** **web** 📕
+- - **Programmer** **Javascript** **Mobile** 📘
+- - **Programmer** **Java** 📓
+- - **Python Programmer** 📙
